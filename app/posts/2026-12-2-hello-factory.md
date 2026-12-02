@@ -12,7 +12,7 @@ People have been hyping agent factories, or swarms, or whatever the name dujour 
 
 I figure the basic pattern is a boss and some minions to start. So I fired up Fable as a boss, and being the anti-lock-in kind of guy that I am, I want to see Claude bossing around both Codex AND Antigravity. Trillions of dollars of market cap working just for me. Cats and dogs living together!
 
-Anyways, Rex seemed like a [super]logical choice for my future money-making factory because the design feels very agent native, and it has all the primitives my “Commander” needed to talk to the other harnesses like `rex block` for listing the sessions I have open, `rex capture` to spy on the minions, and `rex send` to crack the whip.
+Anyways, [Rex](https://www.superlogical.com/rex) seemed like a [super]logical choice for my future money-making factory because the design feels very agent native, and it has all the primitives my “Commander” needed to talk to the other harnesses like `rex block` for listing the sessions I have open, `rex capture` to spy on the minions, and `rex send` to crack the whip.
 
 And lo and behold, day 1 of my empire…..
 
