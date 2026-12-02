@@ -5,8 +5,22 @@
     <link>https://chad.cm</link>
     <description>My thoughts on programming, Java, building companies, devrel, and more.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 18 Nov 2026 14:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:14:04 +0000</lastBuildDate>
     <generator>Arc Static Site Generator</generator>
+
+    <item>
+      <title>Hello, factory!</title>
+      <link>https://chad.cm/posts/2026-12-2-hello-factory.html</link>
+      <description>People have been hyping agent factories, or swarms, or whatever the name dujour is.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://chad.cm/posts/2026-12-2-hello-factory.html</guid>
+      <content:encoded><![CDATA[<p>People have been hyping agent factories, or swarms, or whatever the name dujour is. I think the concept is to have lots of agents doing “super useful stuff” (c)(tm) while you go on a bike ride with your kids. I’m intrigued. I love hanging with my kids!</p>
+<p>I figure the basic pattern is a boss and some minions to start. So I fired up Fable as a boss, and being the anti-lock-in kind of guy that I am, I want to see Claude bossing around both Codex AND Antigravity. Trillions of dollars of market cap working just for me. Cats and dogs living together!</p>
+<p>Anyways, <a href="https://www.superlogical.com/rex">Rex</a> seemed like a [super]logical choice for my future money-making factory because the design feels very agent native, and it has all the primitives my “Commander” needed to talk to the other harnesses like <code>rex block</code> for listing the sessions I have open, <code>rex capture</code> to spy on the minions, and <code>rex send</code> to crack the whip.</p>
+<p>And lo and behold, day 1 of my empire…..</p>
+<p><video controls playsinline preload="metadata" poster="/assets/posts/hello-factory/hello-factory-poster.jpg" width="1756" height="1080" style="display:block;width:100%;height:auto;border:0;border-radius:8px;margin:16px 0;"><source src="/assets/posts/hello-factory/hello-factory.mp4" type="video/mp4"><a href="/assets/posts/hello-factory/hello-factory.mp4">Watch the video</a></video></p>
+]]></content:encoded>
+    </item>
 
     <item>
       <title>From Hermes to Grok Bot</title>
@@ -1140,29 +1154,6 @@ mvn package -Psigned
 <p>What's next?</p>
 <p>[1] Yes, we used Ruby to launch the site quickly back in 2020, but we have since created two new Java static site generators and ported the site over to one of them, to be deployed soon alongside some new other new stuff we're building.</p>
 <p>[2] Ok I used AI to create the image, obviously</p>
-]]></content:encoded>
-    </item>
-
-    <item>
-      <title>The Individualized Creator Economy</title>
-      <link>https://chad.cm/posts/2025-07-02-ice.html</link>
-      <description>What I find interesting in this example is this trend towards, what I&apos;m calling to myself the Individualized Creator Economy, or ICE for sure.</description>
-      <pubDate>Wed, 02 Jul 2025 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://chad.cm/posts/2025-07-02-ice.html</guid>
-      <content:encoded><![CDATA[<p>Like almost every curious engineer, I've been playing around with various AI tools to see what they can do. I've basically hacked on three projects, formed a hypothesis of where the world might be going, and also found some interesting parallels to serverless computing (that my last company focused on).</p>
-<h2>Project 1: Building Speedcam</h2>
-<p>My first project, which is still ongoing, involves porting OpenCV code to Java's new <a href="https://openjdk.org/jeps/454">FFM API</a> for faster object detection. Specifically I have a camera at the front of our property on the road logging speeding offenders. It works, but it's pretty slow, and I'd like to keep the processing both batch oriented, and local. So far so good, but since the API is quite new and OS-specific compiling, linking, etc is complex, you reach the limits of how much even the best frontier models can handle. They mostly just keep regurgitating the same &quot;fixes&quot; probably buried in Stack Overflow and then get increasingly frustrated before giving up.</p>
-<img src="/assets/bingo.png" style="width: 70%; float: right; margin-left: 20px;" />
-<h2>Project 2: Building Arc</h2>
-<p>Then I wanted to write about that experience, but I didn't have a blog, so I built a <a href="/posts/2025-05-28-building-arc">static site generator</a> in Java that puts the HTML/CSS layout at the center, and uses tags and such to embed data. The Java code handles the magic but sort of hides behind the scenes. Many people believe the logic should be at the center of everything, and have the Java code spit out some HTML. This hurts my head, but I think philosophically it's the difference between someone that comes from a classic MVC background (like me), vs someone that comes from a more backend-centric world view.</p>
-<h2>Project 3: Building Bingo</h2>
-<p>Anyways, my third project, if you can even call it that, is ridiculously simple, even stupid (although we coach the kids not to call things stupid). My group is spread across the globe and we meet a few times a year on Zoom to just hang out and chat with no work agenda. But I try not to come empty handed and risk virtual-meeting crickets so I usually bring an ice-breaking game. At 6am, before our 9am meeting, I decided to give Claude Code a whirl to create an <a href="https://github.com/carimura/bingo">interactive Bingo game</a>, and in about an hour, I had a board live that supports multiple rounds of questions, hot keys, a nice little ding when someone gets bingo, and with a bit of prompting I was able to narrow in on questions I thought were decent. And it turned out fun! At least it seemed fun. My team is obligated to tell me it was fun.</p>
-<h2>ICE</h2>
-<p>So why did I re-build a game that surely 100 sites offer, and then write yet-another-post on how AI wrote some HTML and JS that my dog could probably write after a few hours at dog code bootcamp? I guess what I find interesting is this trend towards, what I've decided to call the Individualized Creator Economy (maybe ICE isn't the most popular acronym right now but it felt better than Custom Creator Platform).</p>
-<p><strong>ICE is a return to custom software vs off-the-shelf or as-a-service models.</strong> It's the ability to vibe code (with human in the loop) exactly what you want in the amount of time it would take to search the Internet, give someone your email address, try out their thing, only to find out it wasn't what you thought, etc.</p>
-<p><strong>ICE is software limited only by one's creativity vs one's skillsets.</strong> This I think is the main point. Engineering is not just about writing code or soldering wires, it's about making something come alive. As a kid I used HyperCard to build choose-your-own-adventure games, and Telegard and Wildcat BBS to build BBS sites. As I got older I created companies and used code to make those come alive. Software has become increasingly powerful but also increasingly complicated. Part of what I loved about &quot;serverless&quot; was the notion of abstracting out the infra layer, and AI tools seem to be trending towards a world in which you can abstract out a lot of the heavy lift of code also -- limited by creativity.</p>
-<p><strong>ICE is moving faster while still following the rules of a larger organization.</strong> In my Bingo example, technically, I'm supposed to put all new software through a security review before using it for work. But this could take months, so having it ready by my 9am meeting is obviously untenable. Enter ICE -- where I can build it, and no sensitive data were harmed in the process. Maybe this is the biggest point here, IDK.</p>
-<p>What do you think? Is this <span style="text-decoration: line-through;">stupid</span> your experience?</p>
 ]]></content:encoded>
     </item>
   </channel>
