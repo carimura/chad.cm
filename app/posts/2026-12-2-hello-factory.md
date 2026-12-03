@@ -17,3 +17,5 @@ Anyways, [Rex](https://www.superlogical.com/rex) seemed like a [super]logical ch
 And lo and behold, day 1 of my empire…..
 
 <video controls playsinline preload="metadata" poster="/assets/posts/hello-factory/hello-factory-poster.jpg" width="1756" height="1080" style="display:block;width:100%;height:auto;border:0;border-radius:8px;margin:16px 0;"><source src="/assets/posts/hello-factory/hello-factory.mp4" type="video/mp4"><a href="/assets/posts/hello-factory/hello-factory.mp4">Watch the video</a></video>
+
+<a href="/assets/posts/hello-factory/hello-factory-workers.webp"><img src="/assets/posts/hello-factory/hello-factory-workers.webp" alt="Terminal with several AI coding workers running side by side on Shepherd's Song" width="2292" height="1408" loading="lazy" style="display:block;width:100%;max-width:100%;height:auto;border-radius:8px;margin:16px 0;"></a>
